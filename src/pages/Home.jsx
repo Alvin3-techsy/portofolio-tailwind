@@ -63,7 +63,7 @@ function Home() {
     {
       name: 'Visual Studio Code',
       description: 'Code editor',
-      logo: 'https://cdn.simpleicons.org/',
+      logo: 'https://cdn.simpleicons.org/v',
     },
     {
       name: 'Git',
