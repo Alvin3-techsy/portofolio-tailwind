@@ -111,7 +111,7 @@ function Home() {
       title: 'Personal Portfolio',
       category: 'React',
       description:
-        'A personal portfolio website to introduce myself, showcase my projects, and provide contact information.',
+        'My first design of a personal portfolio website to introduce myself, showcase my projects, and provide contact information.',
       technologies: ['React', 'Tailwind CSS', 'React Router'],
       image: '/images/projects/2.png',
       github: '',
